@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  --background: #e9d5ff;
+  --background-soft: #f5ecff;
+  --foreground: #1f1633;
+
+  --primary: #6d28d9;
+  --primary-dark: #4c1d95;
+
+  --secondary: #6b8e23;
+  --accent: #c7d92e;
+
+  --card: rgba(255, 255, 255, 0.55);
+  --card-border: rgba(255, 255, 255, 0.35);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(199, 217, 46, 0.22), transparent 28%),
+    radial-gradient(circle at top right, rgba(109, 40, 217, 0.16), transparent 25%),
+    linear-gradient(180deg, #f3e8ff 0%, #e9d5ff 45%, #ddd6fe 100%);
+  color: var(--foreground);
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  transition: all 0.2s ease;
+}
+
+button {
+  transition: all 0.2s ease;
+}
+
+::selection {
+  background: var(--primary);
+  color: white;
+}
+
+.glass-card {
+  background: var(--card);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 10px 30px rgba(76, 29, 149, 0.12);
+  border-radius: 24px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, var(--primary-dark), var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: white;
+  border-radius: 16px;
+  padding: 0.85rem 1.2rem;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(109, 40, 217, 0.24);
+}
+
+.primary-button:hover {
+  transform: translateY(-1px) scale(1.01);
+  box-shadow: 0 12px 24px rgba(109, 40, 217, 0.3);
+}
+
+.secondary-button {
+  background: rgba(199, 217, 46, 0.18);
+  color: var(--foreground);
+  border: 1px solid rgba(107, 142, 35, 0.25);
+  border-radius: 16px;
+  padding: 0.85rem 1.2rem;
+  font-weight: 600;
+}
+
+.secondary-button:hover {
+  background: rgba(199, 217, 46, 0.28);
+}
+
+.input-field {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(109, 40, 217, 0.12);
+  background: rgba(255, 255, 255, 0.7);
+  padding: 0.95rem 1rem;
+  outline: none;
+}
+
+.input-field:focus {
+  border-color: rgba(109, 40, 217, 0.45);
+  box-shadow: 0 0 0 4px rgba(109, 40, 217, 0.12);
+}
